@@ -1,6 +1,6 @@
 # Pi Todo Tracker Extension
 
-A [pi coding agent](https://github.com/nicobailon/pi-coding-agent) extension that gives the LLM a persistent todo widget and a `todo` tool for tracking multi-step task progress in real time.
+A [pi coding agent](https://github.com/badlogic/pi-mono) extension that gives the LLM a persistent todo widget and a `todo` tool for tracking multi-step task progress in real time.
 
 ## Features
 
@@ -16,13 +16,13 @@ A [pi coding agent](https://github.com/nicobailon/pi-coding-agent) extension tha
 
 ### Prerequisites
 
-- [pi coding agent](https://github.com/nicobailon/pi-coding-agent) installed and configured.
+- [pi coding agent](https://github.com/badlogic/pi-mono) installed and configured.
 
 ### Install via pi
 
 ```bash
 # From git
-pi install git:github.com/<user>/pi-todo
+pi install git:github.com/kirang89/pi-todo
 
 # Or from npm (once published)
 pi install npm:pi-todo
@@ -40,7 +40,7 @@ cp extensions/index.ts ~/.pi/agent/extensions/todo-tracker/
 ### Try without installing
 
 ```bash
-pi -e git:github.com/<user>/pi-todo
+pi -e git:github.com/kirang89/pi-todo
 ```
 
 ### Verify
